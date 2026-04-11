@@ -1,0 +1,12 @@
+[
+  {
+    "role": "user",
+    "content": "What files are in this repo?",
+    "think": null
+  },
+  {
+    "role": "assistant",
+    "content": "<montage-thinkTo list the files in the current repository, we need read the directory. Since we are connected to the user's GitHub repository, we can the <montage-read> action to read the files in the repository.\n</age-think>",
+    "think": null
+  }
+]

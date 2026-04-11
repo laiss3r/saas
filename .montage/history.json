@@ -28,5 +28,15 @@
     "role": "assistant",
     "content": "",
     "think": "To create site, we need to create the basic files and directories for a website. This includes an index.html file, a stylesheet (styles.css), and a script file (script.js). We will also create a directory for any images or assets."
+  },
+  {
+    "role": "user",
+    "content": "so can you create a landing page for laisa dev a developer",
+    "think": null
+  },
+  {
+    "role": "assistant",
+    "content": "<montage-think>\nTo create a landing page for Laisa Dev, a developer, we will need to create an HTML file for the structure, a CSS file for styling and a JavaScript file any interactive elements. We will also need create a basic directory structure to organize these files. \n</montageink>",
+    "think": null
   }
 ]

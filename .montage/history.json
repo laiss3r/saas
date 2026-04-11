@@ -48,5 +48,15 @@
     "role": "assistant",
     "content": "<montage-think>\nTo create a basic landing page for Laisa Dev, we will create the following files: index.html, styles.css, and script.js. will also create a basic directory structure to organize files. The index.html file will contain the structure of the page, the styles file will contain the, and the script file will contain any elements.\n</mont-think>",
     "think": null
+  },
+  {
+    "role": "user",
+    "content": "start creating and push to git",
+    "think": null
+  },
+  {
+    "role": "assistant",
+    "content": "<montage-think>\nTo create a basic landing page foraisa Dev, will create the following files:.html, styles.css and script.js. will also create a directory structure to organize these files. The index.html file contain the structure of the page, the styles.css file will contain the, and the script file will contain any elements. We will push these files to GitHub repository.\n</mont-think>",
+    "think": null
   }
 ]
